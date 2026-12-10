@@ -14,3 +14,7 @@ test_data/info.log
 *.pptx
 # published papers (copyrighted; cited by DOI in README instead)
 *.pdf
+
+# script outputs (regenerated on each run; README figures live in files_for_docs/)
+/*.png
+/*.csv
