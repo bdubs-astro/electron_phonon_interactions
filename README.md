@@ -40,7 +40,7 @@ At sufficiently high temperatures, the dashed line and the model curve converge 
 ## Indirect Band Gap vs. T
 
 $$
-\hbar\omega_{\mathrm{ind}}(T) = \hbar\omega_{\mathrm{ind}}(0) - \frac{\zeta T_D}{2}\left[\left\{1 + \left(\frac{2T}{T_D}\right)^{p}\right\}^{1/p} - 1\right]
+\hbar\omega_{\mathrm{ind}}(T) = \hbar\omega_{\mathrm{ind}}(0) - \frac{\zeta T_D}{2}\left[\left\lbrace 1 + \left(\frac{2T}{T_D}\right)^{p}\right\rbrace ^{1/p} - 1\right]
 $$
 
 
