@@ -91,8 +91,12 @@ Cardona's Eq. (17) is not new in his paper. It is an empirical expression from e
 
 In this model, the band-gap shift is a weighted sum over the phonon energy spectrum. Pässler describes that spectrum by its first two moments:
 
-- $\Theta = \langle\varepsilon\rangle / k_B$, the **average phonon temperature**: the centre of gravity of the phonon spectrum, expressed as a temperature (Eq. 11).
-- $\Delta = \sqrt{\langle\varepsilon^2\rangle - \langle\varepsilon\rangle^2} / \langle\varepsilon\rangle$, the **dispersion coefficient**: the relative width of the spectrum (Eq. 12). $\Delta = 0$ means all phonons have the same energy (a single Bose–Einstein oscillator); larger $\Delta$ means a broader spectrum.
+$$
+\Theta = \frac{\langle\varepsilon\rangle}{k_B} \qquad\qquad \Delta = \frac{\sqrt{\langle\varepsilon^2\rangle - \langle\varepsilon\rangle^2}}{\langle\varepsilon\rangle}
+$$
+
+- $\Theta$ is the **average phonon temperature**: the centre of gravity of the phonon spectrum, expressed as a temperature (Eq. 11).
+- $\Delta$ is the **dispersion coefficient**: the relative width of the spectrum (Eq. 12). $\Delta = 0$ means all phonons have the same energy (a single Bose–Einstein oscillator); larger $\Delta$ means a broader spectrum.
 
 The third parameter, $\alpha$, is the limiting slope $-dE/dT$ as $T \to \infty$ (Eq. 3), the counterpart of Cardona's $\zeta$.
 
