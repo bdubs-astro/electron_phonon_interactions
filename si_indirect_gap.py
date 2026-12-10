@@ -38,6 +38,7 @@ from typing import Callable
 import numpy as np
 
 from aux_functions.add_plot_tab import TabbedPlotWindow
+from aux_functions.paessler import paessler_shift
 import addcopyfighandler  # noqa: F401  allows ctrl+c to copy the current figure
 
 HC_EV_NM = 1239.84198  # hc in eV*nm
@@ -87,15 +88,7 @@ P_TMAX_FIT = 415   # K, upper end of the Si data Pässler fitted
 
 
 def paessler_gap(T):
-    D2 = P_DELTA ** 2
-    x = 2 * T / P_THETA
-    c2 = np.pi ** 2 / (3 * (1 + D2))
-    c3 = (3 * D2 - 1) / 4
-    c4 = 8 / 3
-    with np.errstate(divide="ignore", over="ignore"):
-        bose = 1 / np.expm1(P_THETA / T)  # -> 0 as T -> 0
-    root = (1 + c2 * x**2 + c3 * x**3 + c4 * x**4 + x**6) ** (1 / 6) - 1
-    return E0_SI - P_ALPHA * P_THETA * ((1 - 3 * D2) * bose + 1.5 * D2 * root)
+    return E0_SI + paessler_shift(T, P_ALPHA, P_THETA, P_DELTA)
 
 
 CARDONA = GapModel(
