@@ -55,7 +55,7 @@ $$
 The paper doesn't give $T_D$ directly. It comes from the quoted zero-point renormalization:
 
 $$
--\frac{\zeta T_D}{2} = -64\ \mathrm{meV} \quad\Rightarrow\quad T_D = \frac{2 \times 64\ \mathrm{meV}}{0.318\ \mathrm{meV\,K^{-1}}} \approx 402.5\ \mathrm{K}
+-\frac{\zeta T_D}{2} = -64\ \mathrm{meV} \quad\Rightarrow\quad T_D = \frac{2 \times 64\ \mathrm{meV}}{0.318\ \mathrm{meV\ K^{-1}}} \approx 402.5\ \mathrm{K}
 $$
 
 Note that the derived value of $T_D$ (402.5 K) differs from the handbook Debye temperature for Si (645 K) because phonon modes contribute differently to band-gap renormalization than to heat capacity. It is therefore an effective characteristic temperature rather than the conventional Debye temperature.
@@ -92,7 +92,7 @@ Cardona's Eq. (17) is not new in his paper. It is an empirical expression from e
 In this model, the band-gap shift is a weighted sum over the phonon energy spectrum. Pässler describes that spectrum by its first two moments:
 
 - $\Theta = \langle\varepsilon\rangle / k_B$, the **average phonon temperature**: the centre of gravity of the phonon spectrum, expressed as a temperature (Eq. 11).
-- $\Delta = \sqrt{\langle\varepsilon^2\rangle - \langle\varepsilon\rangle^2} \,/\, \langle\varepsilon\rangle$, the **dispersion coefficient**: the relative width of the spectrum (Eq. 12). $\Delta = 0$ means all phonons have the same energy (a single Bose–Einstein oscillator); larger $\Delta$ means a broader spectrum.
+- $\Delta = \sqrt{\langle\varepsilon^2\rangle - \langle\varepsilon\rangle^2} / \langle\varepsilon\rangle$, the **dispersion coefficient**: the relative width of the spectrum (Eq. 12). $\Delta = 0$ means all phonons have the same energy (a single Bose–Einstein oscillator); larger $\Delta$ means a broader spectrum.
 
 The third parameter, $\alpha$, is the limiting slope $-dE/dT$ as $T \to \infty$ (Eq. 3), the counterpart of Cardona's $\zeta$.
 
