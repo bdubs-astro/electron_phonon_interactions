@@ -12,3 +12,5 @@ venv/
 *.md.bak
 test_data/info.log
 *.pptx
+# published papers (copyrighted; cited by DOI in README instead)
+*.pdf
